@@ -1,0 +1,1 @@
+MATCH (a:Author)-[r]->(b:Book)<-[s]-(c:Reader)

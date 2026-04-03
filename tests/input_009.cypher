@@ -1,0 +1,1 @@
+MATCH (a:Student)-[r]-(b:Course), (a)-[s]-(c:Department)

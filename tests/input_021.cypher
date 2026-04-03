@@ -1,0 +1,1 @@
+MATCH (a:User)-[r:CREATED]->(b:Post), (a)-[s:FOLLOWS]->(c:User)

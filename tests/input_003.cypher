@@ -1,0 +1,1 @@
+MATCH (x:Company)-[link]-(y:Product)

@@ -1,0 +1,1 @@
+MATCH (a:Product)-[r]->(b:Category) WHERE a.price > 100 AND b.active = true

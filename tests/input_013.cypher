@@ -1,0 +1,1 @@
+MATCH (a:Person {age: 30})-[r]-(b:City)

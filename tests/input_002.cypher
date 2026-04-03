@@ -1,0 +1,1 @@
+MATCH (a:Team)-[r]-(b:Event)

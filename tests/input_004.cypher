@@ -1,0 +1,1 @@
+MATCH (a:User)-[r]->(b:Post)

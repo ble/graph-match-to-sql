@@ -1,0 +1,1 @@
+MATCH (a:User)-[r {since: 2020}]->(b:Group)

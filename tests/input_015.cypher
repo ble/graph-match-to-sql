@@ -1,0 +1,1 @@
+MATCH (a:Person {name: 'Alice'})-[r {type: 'friend'}]-(b:Person {age: 25})

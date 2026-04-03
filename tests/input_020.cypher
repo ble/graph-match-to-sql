@@ -1,0 +1,1 @@
+MATCH (a:Person)-[r:LIVES_IN]->(b:City)-[s:LOCATED_IN]->(c:Country)

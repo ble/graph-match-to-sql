@@ -1,0 +1,1 @@
+MATCH (a:Person)-[r]-(b:City) WHERE a.name = 'Bob'

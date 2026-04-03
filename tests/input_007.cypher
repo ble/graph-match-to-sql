@@ -1,0 +1,1 @@
+MATCH (a:Person)-[r]-(b:City), (b)-[s]-(c:Country)

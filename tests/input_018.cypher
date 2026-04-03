@@ -1,0 +1,1 @@
+MATCH (a:Employee)-[r]-(b:Department), (b)-[s]-(c:Company) WHERE c.country = 'USA'
